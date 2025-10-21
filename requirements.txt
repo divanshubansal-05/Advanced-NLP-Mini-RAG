@@ -1,0 +1,9 @@
+pymupdf
+pandas
+numpy
+scikit-learn
+sentence-transformers
+transformers
+torch
+faiss-cpu
+tqdm
